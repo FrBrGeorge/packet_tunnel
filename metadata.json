@@ -1,0 +1,6 @@
+{
+  "name": "Packet Tunneling Gateway",
+  "description": "An interactive workspace and visualizer for a high-performance Python asyncio packet tunneling protocol that transmits IPv4, IPv6, Control, Message, and Padding packets over SSL-secured TCP lines with dynamic queue bunching and custom padding modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

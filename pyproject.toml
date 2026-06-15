@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "packet-tunnel-gateway"
+dynamic = ["version"]
+description = "A high-performance Python asyncio packet tunneling protocol gateway over SSL TCP."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [
+    { name = "Fr. Br. George", email = "frbrgeorge@gmail.com" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: System :: Networking",
+    "Framework :: AsyncIO"
+]
+dependencies = []
+
+[tool.setuptools]
+packages = ["packet_tunnel"]
+
+[tool.setuptools.dynamic]
+version = {attr = "packet_tunnel.__version__"}
